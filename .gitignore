@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Служебные файлы коммитов (локально)
+commit-message.txt
+
+# Адрес и ключ модели, локально
+llm.local.json
+
+# Незавершённые загрузки субтитров
+.incoming/
+
+# OS
+.DS_Store
+Thumbs.db

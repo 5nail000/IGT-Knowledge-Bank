@@ -1,0 +1,17 @@
+{
+  "channel": "oxytera",
+  "channel_name": "Oxytera",
+  "playlist": "kruglyy-stol-igt",
+  "title": "Круглый стол по ИГТ",
+  "playlist_url": "https://www.youtube.com/playlist?list=PLJoGFMhUBTt_tzCWebIjcQ9J7ZJ5tI27Z",
+  "topic": "Интервальная гипоксическая тренировка (ИГТ), Q&A с экспертом",
+  "speaker": "Е. Егоров (Берлин)",
+  "language": "ru",
+  "episodes_count": 11,
+  "total_questions": 157,
+  "summary": "summary.md",
+  "reviews_dir": "reviews",
+  "transcripts_dir": "transcripts",
+  "status": "reviews_ready",
+  "last_updated": "2026-12-15"
+}

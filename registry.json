@@ -1,0 +1,101 @@
+{
+  "project": "IGT-Knowledge-Bank",
+  "version": 1,
+  "speaker": "Е. Егоров (Берлин)",
+  "channels": {
+    "oxytera": {
+      "name": "Oxytera",
+      "slug": "oxytera",
+      "note": "В эфирах аппарат и компанию также называют Oxyterra. Slug источника остаётся oxytera.",
+      "playlists": {
+        "kruglyy-stol-igt": {
+          "title": "Круглый стол по ИГТ",
+          "slug": "kruglyy-stol-igt",
+          "playlist_url": "https://www.youtube.com/playlist?list=PLJoGFMhUBTt_tzCWebIjcQ9J7ZJ5tI27Z",
+          "topic": "Интервальная гипоксическая тренировка (ИГТ), Q&A",
+          "speaker": "Е. Егоров (Берлин)",
+          "path": "channels/oxytera/kruglyy-stol-igt",
+          "videos": [
+            {
+              "episode": 1,
+              "video_id": "fx9eiEDjk50",
+              "title": "Круглый стол по ИГТ — 1-й эфир",
+              "url": "https://www.youtube.com/watch?v=fx9eiEDjk50",
+              "review": "reviews/эфир-01.md"
+            },
+            {
+              "episode": 2,
+              "video_id": "g_g9RJ67QRQ",
+              "title": "Круглый стол по ИГТ — 2-й эфир",
+              "url": "https://www.youtube.com/watch?v=g_g9RJ67QRQ",
+              "review": "reviews/эфир-02.md"
+            },
+            {
+              "episode": 3,
+              "video_id": "f14rBqbPc_Y",
+              "title": "Круглый стол по ИГТ — 3-й эфир",
+              "url": "https://www.youtube.com/watch?v=f14rBqbPc_Y",
+              "review": "reviews/эфир-03.md"
+            },
+            {
+              "episode": 4,
+              "video_id": "WxGiHChHN7k",
+              "title": "Круглый стол по ИГТ — 4-й эфир",
+              "url": "https://www.youtube.com/watch?v=WxGiHChHN7k",
+              "review": "reviews/эфир-04.md"
+            },
+            {
+              "episode": 5,
+              "video_id": "faDbq01w0T0",
+              "title": "Круглый стол по ИГТ — 5-й эфир",
+              "url": "https://www.youtube.com/watch?v=faDbq01w0T0",
+              "review": "reviews/эфир-05.md"
+            },
+            {
+              "episode": 6,
+              "video_id": "0peFD5S6r0Q",
+              "title": "Круглый стол по ИГТ — 6-й эфир",
+              "url": "https://www.youtube.com/watch?v=0peFD5S6r0Q",
+              "review": "reviews/эфир-06.md"
+            },
+            {
+              "episode": 7,
+              "video_id": "6gB3UF_qvfs",
+              "title": "Круглый стол по ИГТ — 7-й эфир",
+              "url": "https://www.youtube.com/watch?v=6gB3UF_qvfs",
+              "review": "reviews/эфир-07.md"
+            },
+            {
+              "episode": 8,
+              "video_id": "rRYHo6eMJNs",
+              "title": "Круглый стол по ИГТ — 8-й эфир",
+              "url": "https://www.youtube.com/watch?v=rRYHo6eMJNs",
+              "review": "reviews/эфир-08.md"
+            },
+            {
+              "episode": 9,
+              "video_id": "Uay_es8jxao",
+              "title": "Круглый стол по ИГТ — 9-й эфир",
+              "url": "https://www.youtube.com/watch?v=Uay_es8jxao",
+              "review": "reviews/эфир-09.md"
+            },
+            {
+              "episode": 10,
+              "video_id": "DLxK0HhZDa8",
+              "title": "Круглый стол по ИГТ — 10-й эфир",
+              "url": "https://www.youtube.com/watch?v=DLxK0HhZDa8",
+              "review": "reviews/эфир-10.md"
+            },
+            {
+              "episode": 11,
+              "video_id": "Idz8nNryI8w",
+              "title": "Круглый стол по ИГТ — 11-й эфир",
+              "url": "https://www.youtube.com/watch?v=Idz8nNryI8w",
+              "review": "reviews/эфир-11.md"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

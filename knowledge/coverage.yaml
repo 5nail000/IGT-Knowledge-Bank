@@ -1,0 +1,571 @@
+episodes:
+- episode: 1
+  video_id: fx9eiEDjk50
+  questions:
+  - number: 1
+    claims:
+    - IGT-SUPP-003
+  - number: 2
+    claims:
+    - IGT-SPORT-006
+  - number: 3
+    claims:
+    - IGT-SPORT-010
+  - number: 4
+    claims:
+    - IGT-CO2-002
+  - number: 5
+    claims:
+    - IGT-SPORT-002
+    - IGT-IMM-007
+  - number: 6
+    claims:
+    - IGT-SPORT-005
+  - number: 7
+    claims:
+    - IGT-CO2-004
+    - IGT-CO2-005
+  - number: 8
+    claims:
+    - IGT-CO2-003
+  - number: 9
+    claims:
+    - IGT-CVN-001
+    - IGT-CVN-002
+  - number: 10
+    claims:
+    - IGT-POP-003
+  - number: 11
+    claims:
+    - IGT-POP-001
+  - number: 12
+    claims:
+    - IGT-CO2-001
+    - IGT-CO2-002
+  - number: 13
+    claims:
+    - IGT-DOSE-011
+  - number: 14
+    claims:
+    - IGT-IMM-003
+  - number: 15
+    claims:
+    - IGT-CVN-001
+  - number: 16
+    claims:
+    - IGT-IMM-002
+  - number: 17
+    claims:
+    - IGT-SAFE-001
+    - IGT-POP-001
+    - IGT-EQ-001
+  - number: 18
+    claims:
+    - IGT-PROT-001
+    - IGT-PROT-006
+    - IGT-PROT-008
+  - number: 19
+    claims:
+    - IGT-DOSE-001
+    - IGT-DAILY-002
+  - number: 20
+    disposition: no_claim
+    reason: Вопрос о том, где купить книги. Методического тезиса нет.
+  - number: 21
+    claims:
+    - IGT-POP-004
+  - number: 22
+    claims:
+    - IGT-IMM-002
+  - number: 23
+    claims:
+    - IGT-EFF-001
+- episode: 2
+  video_id: g_g9RJ67QRQ
+  questions:
+  - number: 1
+    claims:
+    - IGT-SAFE-002
+  - number: 2
+    claims:
+    - IGT-CO2-004
+  - number: 3
+    claims:
+    - IGT-PROT-001
+  - number: 4
+    claims:
+    - IGT-DOSE-016
+  - number: 5
+    claims:
+    - IGT-SUPP-012
+  - number: 6
+    claims:
+    - IGT-PROT-009
+  - number: 7
+    claims:
+    - IGT-PROT-007
+  - number: 8
+    disposition: no_claim
+    reason: Ксенонотерапия вне практики спикера в этом эфире, ответа нет.
+  - number: 9
+    claims:
+    - IGT-SAFE-003
+  - number: 10
+    claims:
+    - IGT-IMM-003
+  - number: 11
+    claims:
+    - IGT-SAFE-001
+    - IGT-IMM-003
+  - number: 12
+    disposition: no_claim
+    reason: Вопрос из чата спикер не понял, ответа нет.
+  - number: 13
+    claims:
+    - IGT-SUPP-001
+  - number: 14
+    claims:
+    - IGT-SUPP-010
+  - number: 15
+    claims:
+    - IGT-PROT-006
+    - IGT-CO2-001
+    - IGT-CO2-011
+- episode: 3
+  video_id: f14rBqbPc_Y
+  questions:
+  - number: 1
+    claims:
+    - IGT-POP-001
+  - number: 2
+    claims:
+    - IGT-CO2-004
+    - IGT-SUPP-004
+    - IGT-SUPP-009
+  - number: 3
+    claims:
+    - IGT-SUPP-005
+  - number: 4
+    claims:
+    - IGT-DOSE-001
+    - IGT-DOSE-002
+    - IGT-DOSE-015
+    - IGT-OXY-001
+    - IGT-OXY-002
+  - number: 5
+    claims:
+    - IGT-PROT-003
+    - IGT-POP-006
+  - number: 6
+    claims:
+    - IGT-CVN-005
+  - number: 7
+    claims:
+    - IGT-CO2-001
+  - number: 8
+    claims:
+    - IGT-IMM-002
+  - number: 9
+    claims:
+    - IGT-LAB-002
+- episode: 4
+  video_id: WxGiHChHN7k
+  questions:
+  - number: 1
+    claims:
+    - IGT-CVN-004
+  - number: 2
+    claims:
+    - IGT-CVN-003
+  - number: 3
+    claims:
+    - IGT-OXY-002
+    - IGT-SUPP-001
+  - number: 4
+    claims:
+    - IGT-DOSE-002
+    - IGT-DOSE-012
+  - number: 5
+    claims:
+    - IGT-OXY-001
+    - IGT-OXY-002
+  - number: 6
+    claims:
+    - IGT-DOSE-013
+  - number: 7
+    claims:
+    - IGT-EQ-001
+  - number: 8
+    claims:
+    - IGT-PROT-010
+  - number: 9
+    claims:
+    - IGT-CVN-005
+  - number: 10
+    claims:
+    - IGT-SPORT-008
+  - number: 11
+    disposition: no_claim
+    reason: Обзор не сохранил содержательный тезис уточняющего вопроса.
+  - number: 12
+    disposition: no_claim
+    reason: Слушателя отправили в Telegram, клинического тезиса нет.
+  - number: 13
+    claims:
+    - IGT-CVN-006
+  - number: 14
+    claims:
+    - IGT-CVN-007
+  - number: 15
+    claims:
+    - IGT-POP-001
+    - IGT-POP-002
+- episode: 5
+  video_id: faDbq01w0T0
+  questions:
+  - number: 1
+    disposition: no_claim
+    reason: Обзор фиксирует только обсуждение индивидуальных протоколов, без параметров.
+  - number: 2
+    claims:
+    - IGT-OXY-001
+    - IGT-OXY-002
+  - number: 3
+    claims:
+    - IGT-CVN-001
+  - number: 4
+    claims:
+    - IGT-DOSE-014
+  - number: 5
+    claims:
+    - IGT-DOSE-006
+  - number: 6
+    claims:
+    - IGT-POP-001
+  - number: 7
+    claims:
+    - IGT-DAILY-001
+  - number: 8
+    claims:
+    - IGT-DAILY-001
+  - number: 9
+    disposition: no_claim
+    reason: Неразобранные вопросы отложены в Telegram.
+- episode: 6
+  video_id: 0peFD5S6r0Q
+  questions:
+  - number: 1
+    claims:
+    - IGT-SAFE-007
+  - number: 2
+    claims:
+    - IGT-SAFE-008
+  - number: 3
+    claims:
+    - IGT-SPORT-007
+  - number: 4
+    claims:
+    - IGT-CO2-001
+  - number: 5
+    claims:
+    - IGT-SUPP-010
+    - IGT-EQ-002
+  - number: 6
+    claims:
+    - IGT-CO2-001
+    - IGT-CO2-011
+  - number: 7
+    claims:
+    - IGT-GYM-002
+  - number: 8
+    claims:
+    - IGT-IMM-002
+  - number: 9
+    claims:
+    - IGT-SUPP-012
+  - number: 10
+    claims:
+    - IGT-IMM-003
+    - IGT-GYM-003
+- episode: 7
+  video_id: 6gB3UF_qvfs
+  questions:
+  - number: 1
+    claims:
+    - IGT-CO2-004
+  - number: 2
+    claims:
+    - IGT-GYM-001
+  - number: 3
+    claims:
+    - IGT-SUPP-011
+  - number: 4
+    claims:
+    - IGT-SUPP-014
+  - number: 5
+    claims:
+    - IGT-CVN-011
+  - number: 6
+    claims:
+    - IGT-DOSE-015
+  - number: 7
+    claims:
+    - IGT-IMM-006
+  - number: 8
+    disposition: no_claim
+    reason: Конкретные нозологии из чата в обзоре не сохранены.
+  - number: 9
+    disposition: no_claim
+    reason: Связка дыхания и ИГТ отложена на отдельный семинар, нового протокола нет.
+- episode: 8
+  video_id: rRYHo6eMJNs
+  questions:
+  - number: 1
+    claims:
+    - IGT-SUPP-001
+    - IGT-SUPP-002
+    - IGT-SUPP-003
+  - number: 2
+    claims:
+    - IGT-DOSE-004
+    - IGT-PROT-010
+  - number: 3
+    claims:
+    - IGT-PROT-006
+  - number: 4
+    claims:
+    - IGT-PROT-007
+  - number: 5
+    claims:
+    - IGT-SAFE-004
+    - IGT-SAFE-005
+  - number: 6
+    claims:
+    - IGT-DOSE-003
+  - number: 7
+    claims:
+    - IGT-DOSE-007
+    - IGT-DAILY-003
+  - number: 8
+    claims:
+    - IGT-EFF-005
+  - number: 9
+    claims:
+    - IGT-PROT-008
+    - IGT-DAILY-003
+  - number: 10
+    claims:
+    - IGT-SAFE-006
+    - IGT-OXY-002
+    - IGT-POP-004
+    - IGT-POP-005
+  - number: 11
+    claims:
+    - IGT-POP-001
+  - number: 12
+    claims:
+    - IGT-IMM-001
+  - number: 13
+    claims:
+    - IGT-CVN-010
+    - IGT-IMM-004
+  - number: 14
+    claims:
+    - IGT-CVN-001
+  - number: 15
+    claims:
+    - IGT-SPORT-009
+  - number: 16
+    claims:
+    - IGT-CVN-005
+  - number: 17
+    claims:
+    - IGT-SAFE-009
+  - number: 18
+    disposition: no_claim
+    reason: Приглашение на съезд к методу не относится.
+  - number: 19
+    claims:
+    - IGT-EQ-003
+  - number: 20
+    claims:
+    - IGT-CO2-006
+  - number: 21
+    claims:
+    - IGT-SPORT-005
+    - IGT-LAB-001
+  - number: 22
+    claims:
+    - IGT-SUPP-002
+    - IGT-SUPP-004
+    - IGT-SUPP-005
+  - number: 23
+    claims:
+    - IGT-SPORT-005
+  - number: 24
+    claims:
+    - IGT-SPORT-005
+  - number: 25
+    claims:
+    - IGT-SPORT-011
+  - number: 26
+    claims:
+    - IGT-SPORT-011
+  - number: 27
+    disposition: no_claim
+    reason: Спикер не знает, почему сняли с производства гипоксикаторы Стерлова.
+  - number: 28
+    claims:
+    - IGT-EQ-003
+  - number: 29
+    claims:
+    - IGT-EQ-001
+  - number: 30
+    claims:
+    - IGT-EQ-002
+  - number: 31
+    claims:
+    - IGT-IMM-004
+- episode: 9
+  video_id: Uay_es8jxao
+  questions:
+  - number: 1
+    claims:
+    - IGT-SUPP-006
+  - number: 2
+    claims:
+    - IGT-SUPP-006
+  - number: 3
+    claims:
+    - IGT-EQ-004
+  - number: 4
+    claims:
+    - IGT-CO2-006
+  - number: 5
+    claims:
+    - IGT-CO2-006
+  - number: 6
+    claims:
+    - IGT-CO2-001
+  - number: 7
+    claims:
+    - IGT-SUPP-006
+  - number: 8
+    claims:
+    - IGT-CO2-009
+    - IGT-POP-004
+- episode: 10
+  video_id: DLxK0HhZDa8
+  questions:
+  - number: 1
+    claims:
+    - IGT-SAFE-014
+    - IGT-OXY-003
+    - IGT-SPORT-001
+    - IGT-SPORT-002
+    - IGT-SPORT-003
+    - IGT-SPORT-013
+    - IGT-EFF-002
+  - number: 2
+    claims:
+    - IGT-PROT-002
+    - IGT-PROT-008
+    - IGT-OXY-003
+    - IGT-POP-007
+    - IGT-EFF-002
+  - number: 3
+    claims:
+    - IGT-SUPP-013
+  - number: 4
+    claims:
+    - IGT-SUPP-008
+  - number: 5
+    claims:
+    - IGT-PROT-002
+    - IGT-CO2-008
+  - number: 6
+    claims:
+    - IGT-IMM-002
+  - number: 7
+    claims:
+    - IGT-CO2-007
+    - IGT-CVN-009
+  - number: 8
+    claims:
+    - IGT-EFF-002
+    - IGT-EFF-004
+  - number: 9
+    claims:
+    - IGT-SUPP-001
+    - IGT-SUPP-002
+    - IGT-SUPP-004
+    - IGT-SUPP-007
+  - number: 10
+    claims:
+    - IGT-OXY-003
+  - number: 11
+    claims:
+    - IGT-EQ-005
+    - IGT-EFF-006
+  - number: 12
+    claims:
+    - IGT-EQ-005
+  - number: 13
+    claims:
+    - IGT-CO2-007
+- episode: 11
+  video_id: Idz8nNryI8w
+  questions:
+  - number: 1
+    claims:
+    - IGT-DOSE-008
+  - number: 2
+    claims:
+    - IGT-SUPP-001
+  - number: 3
+    claims:
+    - IGT-SAFE-006
+  - number: 4
+    claims:
+    - IGT-SAFE-004
+    - IGT-DOSE-009
+  - number: 5
+    claims:
+    - IGT-DOSE-004
+    - IGT-DOSE-005
+  - number: 6
+    claims:
+    - IGT-EQ-005
+  - number: 7
+    claims:
+    - IGT-OXY-004
+    - IGT-SPORT-001
+    - IGT-SPORT-004
+  - number: 8
+    claims:
+    - IGT-IMM-009
+  - number: 9
+    claims:
+    - IGT-SUPP-001
+    - IGT-SUPP-002
+    - IGT-SUPP-004
+  - number: 10
+    claims:
+    - IGT-CVN-008
+  - number: 11
+    claims:
+    - IGT-CO2-009
+  - number: 12
+    claims:
+    - IGT-CO2-010
+  - number: 13
+    claims:
+    - IGT-PROT-006
+    - IGT-PROT-008
+    - IGT-DAILY-001
+  - number: 14
+    claims:
+    - IGT-POP-008
+  - number: 15
+    claims:
+    - IGT-SUPP-001
